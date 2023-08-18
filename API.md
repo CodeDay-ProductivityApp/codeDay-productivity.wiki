@@ -20,7 +20,7 @@
         delete: n/a
 
     /users/{id}/goals/due_today:
-        get: get all user goals due todat
+        get: get all user goals due today
         post: n/a
         put: n/a
         delete: n/a
