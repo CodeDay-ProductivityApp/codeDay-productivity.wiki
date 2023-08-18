@@ -19,7 +19,7 @@
         put: n/a
         delete: n/a
 
-    /users/{id}/goals/due?={time_frame}:
+    /users/{id}/goals/due?time_frame={[today, week, month, year]}:
         get: get all user goals due [today, this week, this month, this year]
         post: n/a
         put: n/a
