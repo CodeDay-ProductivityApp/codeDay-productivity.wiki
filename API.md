@@ -157,6 +157,24 @@
         put: update user task blocker by id
         delete: delete user task blocker by id
 
+    /users/{id}/reminders:
+        get: get all user reminders
+        post: create a user reminder
+        put: n/a
+        delete: n/a
+
+    /users/{id}/reminders/{id}:
+        get: get user reminder by id
+        post: n/a
+        put: update user reminder by id
+        delete: delete user reminder by id
+
+    /users/{id}/reminders/{date}:
+        get: get user goal reminders by date
+        post: n/a
+        put: n/a
+        delete: n/a
+
     /users/{id}/goals/{id}/reminders:
         get: get all user goal reminders
         post: create a user goal reminder
