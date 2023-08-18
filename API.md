@@ -19,26 +19,8 @@
         put: n/a
         delete: n/a
 
-    /users/{id}/goals/due_today:
-        get: get all user goals due today
-        post: n/a
-        put: n/a
-        delete: n/a
-
-    /users/{id}/goals/due_this_week:
-        get: get all user goals due this week
-        post: n/a
-        put: n/a
-        delete: n/a
-
-    /users/{id}/goals/due_this_month:
-        get: get all user goals due this month
-        post: n/a
-        put: n/a
-        delete: n/a
-
-    /users/{id}/goals/due_this_year:
-        get: get all user goals due this year
+    /users/{id}/goals/due?={time_frame}:
+        get: get all user goals due [today, this week, this month, this year]
         post: n/a
         put: n/a
         delete: n/a
