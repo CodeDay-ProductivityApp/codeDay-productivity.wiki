@@ -19,6 +19,12 @@
         put: n/a
         delete: n/a
 
+    /users/{id}/goals/due_today:
+        get: get all user goals due todat
+        post: n/a
+        put: n/a
+        delete: n/a
+
     /users/{id}/goals/due_this_week:
         get: get all user goals due this week
         post: n/a
@@ -26,13 +32,13 @@
         delete: n/a
 
     /users/{id}/goals/due_this_month:
-        get: get all user goals due this week
+        get: get all user goals due this month
         post: n/a
         put: n/a
         delete: n/a
 
     /users/{id}/goals/due_this_year:
-        get: get all user goals due this week
+        get: get all user goals due this year
         post: n/a
         put: n/a
         delete: n/a
